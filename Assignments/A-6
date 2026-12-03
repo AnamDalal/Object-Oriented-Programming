@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+class Employee
+{
+    int employeeID;
+    string name;
+
+public:
+
+    // Constructor
+    Employee(int id, string n)
+    {
+        employeeID = id;
+        name = n;
+
+        cout << "Employee Record Created Successfully!" << endl;
+    }
+
+    void display()
+    {
+        cout << "\n--- Employee Details ---" << endl;
+        cout << "Employee ID: " << employeeID << endl;
+        cout << "Employee Name: " << name << endl;
+    }
+
+    // Destructor
+    ~Employee()
+    {
+        cout << "\nEmployee Record Removed from Memory." << endl;
+    }
+};
+
+int main()
+{
+    Employee e1(101, "Anam");
+
+    e1.display();
+
+    return 0;
+}
